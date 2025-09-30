@@ -1,0 +1,342 @@
+/* General Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Smooth scroll */
+html {
+	scroll-behavior: smooth;
+}
+
+/* header start */
+header {
+	position: sticky;
+	top: 0;
+	z-index: 99999;
+	box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+	background: #fff;
+	transition: 0.3s ease;
+}
+
+.navbar-nav .nav-link {
+	font-weight: 600;
+	color: #333;
+	transition: 0.3s;
+	position: relative;
+}
+
+.navbar-nav .nav-link:hover {
+	color: #EAAD13;
+}
+
+.navbar-nav .nav-link::after {
+	content: "";
+	width: 0%;
+	height: 2px;
+	background: #EAAD13;
+	position: absolute;
+	left: 0;
+	bottom: 0;
+	transition: width 0.4s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+	width: 100%;
+}
+
+/* banner start */
+.benner {
+	background: linear-gradient(135deg, #1e1e1e, #3b3b3b);
+	color: #fff;
+	padding: 80px 0;
+	overflow: hidden;
+}
+
+.benner-img img {
+	border-radius: 50%;
+	box-shadow: 0px 8px 25px rgba(0,0,0,0.5);
+	transition: transform 0.4s ease;
+}
+
+.benner-img img:hover {
+	transform: scale(1.05) rotate(-2deg);
+}
+
+.benner-content h1 {
+	font-family: 'Dancing Script', cursive;
+	color: #EAAD13;
+	font-size: 3rem;
+	animation: fadeInDown 1s ease;
+}
+
+.benner-content h2 {
+	font-weight: 700;
+	font-size: 2rem;
+	animation: fadeInUp 1.2s ease;
+}
+
+.benner-content p {
+	margin-top: 15px;
+	font-size: 1.1rem;
+	line-height: 1.8;
+	color: #ddd;
+}
+
+.benner-content button {
+	margin-top: 20px;
+	transition: 0.3s ease;
+}
+
+.benner-content button:hover {
+	transform: scale(1.05);
+	box-shadow: 0px 5px 15px rgba(234, 173, 19, 0.6);
+}
+
+/* Animation keyframes */
+@keyframes fadeInDown {
+	from { opacity: 0; transform: translateY(-50px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+	from { opacity: 0; transform: translateY(50px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+/* education start */
+.education h1 {
+	border-bottom: 3px solid #EAAD13;
+	display: inline-block;
+	padding-bottom: 5px;
+	margin-bottom: 30px;
+	font-weight: bold;
+}
+
+.card {
+	background: #2e2e2e;
+	color: #fff;
+	border: none;
+	border-radius: 12px;
+	box-shadow: 0px 5px 20px rgba(0,0,0,0.4);
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+	transform: translateY(-8px);
+	box-shadow: 0px 10px 25px rgba(0,0,0,0.6);
+}
+
+.card .card-title h5 {
+	color: #EAAD13;
+}
+
+/* portfolio start */
+.portfolio h1 {
+	font-size: 2.5rem;
+	font-weight: bold;
+	text-transform: uppercase;
+}
+
+.portfolio h1 span {
+	color: #EAAD13;
+	font-family: 'Dancing Script';
+	font-weight: 700;
+}
+
+.card-1 {
+	overflow: hidden;
+	border-radius: 12px;
+	cursor: pointer;
+	box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+	transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-1:hover {
+	transform: translateY(-10px) scale(1.02);
+	box-shadow: 0px 10px 25px rgba(0,0,0,0.6);
+}
+
+.project-image img {
+	transition: transform 0.5s ease;
+}
+
+.card-1:hover .project-image img {
+	transform: scale(1.1);
+}
+
+.project-image .project-content {
+	position: absolute;
+	opacity: 0;
+	visibility: hidden;
+	transition: all 0.5s ease;
+	background-color: rgba(0, 0, 0, 0.8);
+	width: 100%;
+	height: 100%;
+	top: 0;
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	justify-content: center;
+}
+
+.card-1:hover .project-content {
+	opacity: 1;
+	visibility: visible;
+}
+
+.project-content h5,
+.project-content p {
+	color: #fff;
+	text-align: center;
+	animation: fadeInUp 0.8s ease;
+}
+
+/* contact start */
+.us h1 span {
+	color: #EAAD13;
+	font-family: 'Dancing Script';
+	font-weight: 700;
+}
+
+.location {
+	padding: 20px;
+	border: 1px solid #EAAD13;
+	border-radius: 12px;
+	transition: all 0.4s ease;
+	background: #2e2e2e;
+	color: #fff;
+	margin: 10px;
+}
+
+.location i {
+	font-size: 2rem;
+	color: #EAAD13;
+	margin-bottom: 10px;
+}
+
+.location:hover {
+	transform: translateY(-8px);
+	box-shadow: 0px 10px 20px rgba(234,173,19,0.4);
+}
+
+.document form input,
+.document form textarea {
+	width: 100%;
+	margin: 10px 0;
+	padding: 12px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	transition: all 0.3s ease;
+}
+
+.document form input:focus,
+.document form textarea:focus {
+	border-color: #EAAD13;
+	box-shadow: 0px 0px 10px rgba(234,173,19,0.6);
+	outline: none;
+	transform: scale(1.02);
+}
+
+.document form textarea {
+	height: 120px;
+	resize: none;
+}
+
+/* Footer */
+footer {
+	background: #111;
+	color: #aaa;
+	padding: 20px;
+	text-align: center;
+	font-size: 14px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  animation: slideIn 1s ease forwards;
+}
+
+/* Animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Global fade + slide animation */
+@keyframes fadeUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Sabhi common elements par animation */
+h1, h2, h3, p, button, img, .card, nav, footer {
+  animation: fadeUp 1s ease forwards;
+  opacity: 0; /* Initially hidden */
+}
+
+/* Delay ka use karke stagger effect */
+h1 { animation-delay: 0.2s; }
+p { animation-delay: 0.4s; }
+button { animation-delay: 0.6s; }
+img { animation-delay: 0.8s; }
+.card { animation-delay: 1s; }
+
+.navbar-nav .nav-link.active {
+  color: #EAAD13 !important;
+  font-weight: bold;
+  border-bottom: 2px solid #EAAD13;
+}
+
+/* Portfolio card equal size */
+.card-1 {
+    height: 100%;
+}
+
+.project-image {
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.project-image img {
+    width: 100%;
+    height: 200px; /* Fixed height for all cards */
+    object-fit: cover; /* Crop image properly */
+    transition: transform 0.3s;
+}
+
+.project-image:hover img {
+    transform: scale(1.1);
+}
+
+.project-content {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
